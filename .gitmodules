@@ -1,0 +1,3 @@
+[submodule "JinoFileDuplicateCheck"]
+	path = JinoFileDuplicateCheck
+	url = https://github.com/Jino88/JinoFileDuplicateCheck
